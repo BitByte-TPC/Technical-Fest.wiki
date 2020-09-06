@@ -34,3 +34,14 @@
 2. Click on **Google** and enable it.
 3. Provide **Technical-Fest** as the public facing name and **your email** for support.
 4. Click on **Save**.
+
+#### Database
+1. Go to **Firestore** from the Left Side panel and Click on **Create Database**.
+2. Start in **Production Mode** and click **Next**.
+3. Select the nearest loction of Firestore to you. (**asia-south 1** for INDIA).
+4. Click on **Enable**
+5. Make a collection by **collection id = users**.
+6. Give **Document id = sample** with the following fields, email(String), name(String), festId(String), pass(Integer), use any sample data for instance.
+7. Now add the following data -  [Data](https://docs.google.com/document/d/1ETyoFDYUlvc2Rcod6dZLL5B0rXeqMlrvuRoCNvB3TDo/edit?usp=sharing) (This file will be updated as the project progresses.)
+8. Now go to Rules and add rules as described in the doc file.
+9. Do the same for Storage.
