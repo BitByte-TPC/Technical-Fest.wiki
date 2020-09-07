@@ -40,8 +40,7 @@
 2. Start in **Production Mode** and click **Next**.
 3. Select the nearest loction of Firestore to you. (**asia-south 1** for INDIA).
 4. Click on **Enable**
-5. Make a collection by **collection id = users**.
-6. Give **Document id = sample** with the following fields, email(String), name(String), festId(String), pass(Integer), use any sample data for instance.
-7. Now add the following data -  [Data](https://docs.google.com/document/d/1ETyoFDYUlvc2Rcod6dZLL5B0rXeqMlrvuRoCNvB3TDo/edit?usp=sharing) (This file will be updated as the project progresses.)
-8. Now go to Rules and add rules as described in the doc file.
-9. Do the same for Storage.
+5. Join [this google group](https://groups.google.com/g/fossc-iiitdmj-public).
+6. now again to [Firebase Console](https://console.firebase.google.com/) you now have viewing access of database, so just replicate it.
+7. do the same for **Realtime database** and **Storage**.
+8. Do copy the rules from the viewing project and implement the same in yours for **Realtime Database, FireStore and Storage**
